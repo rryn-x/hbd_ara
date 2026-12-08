@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#172e48">
+<meta name="description" content="A little birthday surprise for Ara. Buka kadonya, ya.">
+<title>a little something for Ara ♡</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='48'%3E🩵%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Fredoka:wght@500;600;700&family=Bangers&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="party.css">
+<script src="config.js" defer></script><script src="soundtrack.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<div class="paper-grain" aria-hidden="true"></div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="burst-layer" id="burst" aria-hidden="true"><div class="burst-ring"></div><div class="burst-star"></div></div>
+<main>
+<section class="gift-screen" id="gift-screen" aria-labelledby="gift-heading">
+      <div class="top-note">a little something, just for you</div>
+      <div class="gift-content">
+        <p class="eyebrow">SPECIAL DELIVERY FOR <span data-name>Ara</span></p>
+        <h1 id="gift-heading">psst, ada kado<br>buat kamu.</h1>
+        <div class="gift-stage">
+          <span class="doodle doodle-one" aria-hidden="true">✧</span><span class="doodle doodle-two" aria-hidden="true">♡</span><span class="doodle doodle-three" aria-hidden="true">✧</span>
+          <div class="gift-growth" id="gift-growth">
+            <button class="gift-button" id="gift" aria-label="Ketuk untuk membuka kado, 3 ketukan lagi" aria-describedby="gift-hint">
+              <span class="present" aria-hidden="true"><span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span><span class="box-body"></span><span class="box-lid"></span><span class="ribbon"></span><span class="gift-heart">♡</span><span class="gift-tag">for <span data-name>Ara</span></span></span>
+            </button>
+          </div>
+        </div>
+        <p class="gift-hint" id="gift-hint" aria-live="polite">tap tap tap, buka kadonya ♡</p>
+        <div class="tap-dots" id="tap-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <p class="bottom-note">dibukanya sambil senyum, ya.</p>
+    </section>
+<section class="birthday" id="birthday" hidden aria-labelledby="birthday-heading">
+  <section class="party-intro" id="party" aria-labelledby="birthday-heading">
+    <div class="birthday-top"><span>FOR <span data-name>Ara</span>, WITH LOVE</span><button class="sound-toggle" id="sound-toggle" type="button" aria-label="Putar musik" aria-pressed="false"><span class="sound-icon" aria-hidden="true">♫</span><span id="sound-action" class="sr-only">Putar musik</span></button></div>
+    <p id="music-status" class="sr-only" aria-live="polite"></p>
+    <div class="balloons" id="balloons"></div>
+    <div class="floating-emojis" aria-hidden="true"><span>🥳</span><span>🎂</span><span>✨</span><span>💖</span><span>⭐</span><span>🎁</span><span>🪩</span><span>✨</span></div>
+    <div class="party-copy">
+      <p class="party-kicker">IT'S YOUR DAY, BIRTHDAY GIRL!</p>
+      <h1 id="birthday-heading" tabindex="-1" aria-label="happy birthday, Ara!"><span class="party-greeting">happy birthday,</span><span class="rainbow-name" id="rainbow-name" aria-hidden="true">Ara!</span></h1>
+      <figure class="birthday-meme"><figcaption class="meme-caption" id="tease">YAYY OLDER WOMEN KU OLDER</figcaption><img src="photos/older-women-meme.webp" width="497" height="498" alt="Meme ekspresi senyum usil untuk YAYY OLDER WOMEN KU OLDER" class="meme-photo" decoding="async"></figure>
+      <p class="party-subtitle">hari ini, kamu yang dirayakan.</p>
+      <a class="cake-link" href="#cake-section">ada kue buat kamu 🎂</a>
+      <p class="balloon-hint">psst, balonnya boleh dipencet 🎈</p>
+    </div>
+    <span class="party-bottom-note">a little celebration, just for you ♡</span>
+  </section>
+
+  <section class="cake-section" id="cake-section" aria-labelledby="cake-heading">
+    <p class="eyebrow">MAKE A LITTLE WISH</p>
+    <h2 id="cake-heading">tiup dulu dong</h2>
+    <p class="cake-instruction" id="cake-instruction">tap api atau lilinnya, ya ♡</p>
+    <div class="dimensional-cake" id="cake-stage">
+      <span class="cake-spark cake-spark-one" aria-hidden="true">✧</span><span class="cake-spark cake-spark-two" aria-hidden="true">✧</span>
+      <svg viewBox="0 0 500 420" class="cake-art" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="baseCake" x1="85" y1="240" x2="420" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#397cb6"/><stop offset=".23" stop-color="#8bc6f1"/><stop offset=".52" stop-color="#b6ddfb"/><stop offset=".8" stop-color="#74b3e6"/><stop offset="1" stop-color="#397bb6"/></linearGradient>
+          <linearGradient id="topCake" x1="155" y1="170" x2="353" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#6da8d7"/><stop offset=".3" stop-color="#b6dfff"/><stop offset=".65" stop-color="#d3ebff"/><stop offset="1" stop-color="#85bce6"/></linearGradient>
+          <linearGradient id="icing" x1="250" y1="185" x2="250" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".5" stop-color="#eff9ff"/><stop offset="1" stop-color="#b8d8ef"/></linearGradient>
+          <linearGradient id="candle" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5587c3"/><stop offset=".45" stop-color="#c6e5ff"/><stop offset=".7" stop-color="#92bde8"/><stop offset="1" stop-color="#507fb7"/></linearGradient>
+          <radialGradient id="plate"><stop stop-color="#fff"/><stop offset=".75" stop-color="#edf6ff"/><stop offset="1" stop-color="#abc8e1"/></radialGradient>
+          <radialGradient id="cakeTop"><stop stop-color="#fff"/><stop offset=".8" stop-color="#ecf7ff"/><stop offset="1" stop-color="#c7e2f5"/></radialGradient>
+          <filter id="cakeShadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#3f6e9b" flood-opacity=".19"/></filter>
+          <filter id="flameGlow" x="-120%" y="-80%" width="340%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+        <ellipse cx="250" cy="368" rx="172" ry="21" fill="#8db3d2" opacity=".2"/>
+        <g filter="url(#cakeShadow)">
+          <ellipse cx="250" cy="346" rx="184" ry="32" fill="#9abbd7"/>
+          <ellipse cx="250" cy="338" rx="185" ry="32" fill="url(#plate)"/>
+          <ellipse cx="250" cy="333" rx="166" ry="24" stroke="#fff" stroke-width="3"/>
+          <path d="M105 224h290v82c0 49-290 49-290 0z" fill="url(#baseCake)"/>
+          <ellipse cx="250" cy="306" rx="145" ry="36" fill="url(#baseCake)"/>
+          <path d="M105 248c15 10 26 4 29 22 3 19 17 19 20 0 3-16 18-14 21 9 2 20 20 20 23 0 3-23 20-19 23 2 3 24 21 24 24 0 3-23 22-22 25 0 3 22 20 21 23-1 3-22 19-25 23-5 3 18 20 17 23-3 4-21 19-22 23-6 5 20 21 13 22-3 1-14 6-10 11-15v-27H105z" fill="url(#icing)"/>
+          <ellipse cx="250" cy="221" rx="145" ry="36" fill="url(#cakeTop)"/>
+          <ellipse cx="250" cy="218" rx="134" ry="29" fill="#f8fcff"/>
+          <path d="M155 153h190v63c0 36-190 36-190 0z" fill="url(#topCake)"/>
+          <ellipse cx="250" cy="216" rx="95" ry="25" fill="url(#topCake)"/>
+          <path d="M155 165c7 5 14 7 16 21 3 16 17 16 20 0 3-16 17-11 19 5 3 19 20 19 23 0 3-18 18-16 21 1 3 19 19 17 21-2 3-20 18-18 21-1 3 16 18 16 21-2 3-17 16-14 19-2 4 13 9 9 9-4v-29H155z" fill="url(#icing)"/>
+          <ellipse cx="250" cy="151" rx="95" ry="26" fill="url(#cakeTop)"/>
+          <ellipse cx="250" cy="147" rx="83" ry="19" fill="#fff" opacity=".7"/>
+          <g fill="#f1f9ff" opacity=".9"><ellipse cx="126" cy="310" rx="4" ry="6"/><ellipse cx="144" cy="317" rx="4" ry="6"/><ellipse cx="165" cy="323" rx="4" ry="6"/><ellipse cx="188" cy="328" rx="4" ry="6"/><ellipse cx="212" cy="331" rx="4" ry="6"/><ellipse cx="237" cy="333" rx="4" ry="6"/><ellipse cx="263" cy="333" rx="4" ry="6"/><ellipse cx="288" cy="331" rx="4" ry="6"/><ellipse cx="312" cy="328" rx="4" ry="6"/><ellipse cx="336" cy="323" rx="4" ry="6"/><ellipse cx="357" cy="317" rx="4" ry="6"/><ellipse cx="376" cy="310" rx="4" ry="6"/></g>
+          <path d="M250 276c-13-20-37 3 0 26 37-23 13-46 0-26" fill="#508fc9"/><path d="M247 275c-5-6-11-2-10 2" stroke="#add4f3" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g class="candles">
+          <rect x="181" y="80" width="17" height="70" rx="5" fill="url(#candle)"/><ellipse cx="189.5" cy="80" rx="8.5" ry="3" fill="#dcefff"/>
+          <rect x="241.5" y="67" width="17" height="78" rx="5" fill="url(#candle)"/><ellipse cx="250" cy="67" rx="8.5" ry="3" fill="#dcefff"/>
+          <rect x="302" y="80" width="17" height="70" rx="5" fill="url(#candle)"/><ellipse cx="310.5" cy="80" rx="8.5" ry="3" fill="#dcefff"/>
+          <g stroke="#f6fcff" stroke-width="4"><path d="m182 94 15 9m-15 10 15 9m-15 10 15 9m45-62 15 9m-15 10 15 9m-15 10 15 9m-15 10 13 7m47-49 15 9m-15 10 15 9m-15 10 15 9"/></g>
+          <g stroke="#594c4a" stroke-width="2.5" stroke-linecap="round"><path d="M189.5 80v-9m60.5-4v-9m60.5 22v-9"/></g>
+          <g class="flame flame-one"><ellipse cx="189.5" cy="58" rx="17" ry="23" fill="#ffcf66" opacity=".55" filter="url(#flameGlow)"/><path d="M189.5 34c-2 9-14 19-12 30 2 15 23 15 24 0 0-10-10-19-12-30" fill="#ffba47"/><path d="M189.5 49c-2 6-7 13-6 18 1 7 12 7 13-1 0-5-5-11-7-17" fill="#fff6bf"/></g>
+          <g class="flame flame-two"><ellipse cx="250" cy="45" rx="17" ry="23" fill="#ffcf66" opacity=".55" filter="url(#flameGlow)"/><path d="M250 21c-2 9-14 19-12 30 2 15 23 15 24 0 0-10-10-19-12-30" fill="#ffba47"/><path d="M250 36c-2 6-7 13-6 18 1 7 12 7 13-1 0-5-5-11-7-17" fill="#fff6bf"/></g>
+          <g class="flame flame-three"><ellipse cx="310.5" cy="58" rx="17" ry="23" fill="#ffcf66" opacity=".55" filter="url(#flameGlow)"/><path d="M310.5 34c-2 9-14 19-12 30 2 15 23 15 24 0 0-10-10-19-12-30" fill="#ffba47"/><path d="M310.5 49c-2 6-7 13-6 18 1 7 12 7 13-1 0-5-5-11-7-17" fill="#fff6bf"/></g>
+          <g class="smoke" fill="none" stroke="#94aabe" stroke-width="2.5" stroke-linecap="round"><path d="M189 69c-17-12 15-17-1-31s7-18 5-25"/><path d="M250 56c-15-10 15-17-1-29s7-18 4-25"/><path d="M311 69c-16-12 14-17-2-31s8-18 5-25"/></g>
+        </g>
+      </svg>
+      <button class="candle-tap candle-left" type="button" aria-label="Tiup lilin kiri"><span class="sr-only">Tiup lilin kiri</span></button>
+      <button class="candle-tap candle-middle" type="button" aria-label="Tiup lilin tengah"><span class="sr-only">Tiup lilin tengah</span></button>
+      <button class="candle-tap candle-right" type="button" aria-label="Tiup lilin kanan"><span class="sr-only">Tiup lilin kanan</span></button>
+    </div>
+    <p class="cake-result" id="cake-result" aria-live="polite">make a wish, birthday girl ♡</p>
+    <a class="after-cake-link" id="after-cake-link" href="#moments" hidden>sekarang, scroll pelan-pelan ♡</a>
+  </section>
+  <div id="after-cake" hidden inert>
+      <section class="moments" id="moments" aria-labelledby="moments-heading">
+        <div class="section-heading"><span class="small-heart" aria-hidden="true">♡</span><h2 id="moments-heading">little moments of you</h2><p>dan satu lagu, khusus buat kamu.</p><span class="album-song" id="album-song">Semua Aku Dirayakan · Nadin Amizah</span></div>
+        <div class="photo-list" id="photo-list"></div>
+      </section>
+
+      <section class="reasons" id="reasons" aria-labelledby="reasons-heading">
+        <span class="small-heart" aria-hidden="true">♡</span>
+        <h2 id="reasons-heading">what i like the most<br>about you</h2>
+        <p class="reasons-note">buka satu-satu, ya.</p>
+        <ol class="reason-list" id="reason-list" aria-live="polite" aria-label="Hal-hal yang aku sukai tentangmu"></ol>
+        <button class="reveal-next" id="reveal-next" type="button"><span class="note-envelope" aria-hidden="true">♡</span><span id="reveal-label">tap to open</span></button>
+      </section>
+      <footer class="ending" id="ending" hidden><span class="ending-heart" aria-hidden="true">♡</span><p id="ending-text">see u again next year</p><div class="ending-sticker"><span class="sticker-doodle one" aria-hidden="true">♡</span><span class="sticker-doodle two" aria-hidden="true">♡</span><span class="sticker-doodle three" aria-hidden="true">✧</span><div class="sticker-arrival"><div class="sticker-float"><img class="couple-sticker" src="photos/couple-sticker.png" width="1536" height="1024" alt="Kalian berdua tersenyum dan berciuman di pipi, sebagai stiker tanpa latar" loading="lazy"></div></div></div><span class="ending-sign">for Ara, always with love.</span></footer>
+
+  </div>
+</section>
+</main>
+<noscript><p class="noscript">Aktifkan JavaScript untuk membuka kejutan ini. Happy birthday, Ara! ♡</p></noscript>
+</body>
+</html>
